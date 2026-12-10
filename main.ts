@@ -1,3 +1,5 @@
+// The 3 A.M. Refactor Commit Message, in One Line — entry writer (Node 22 stdlib).
+// Writes the 3 a.m. commit message to /output/entry.txt.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const line =
